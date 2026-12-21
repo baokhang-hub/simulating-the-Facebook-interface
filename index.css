@@ -1,0 +1,400 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #1d1d1e;
+    padding-top: 56px;
+}
+
+.header{
+    width: 100%;
+    height: 56px;
+    display: flex;
+    background-color: #242526;
+    align-items: center;
+    border: 1px solid black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+
+.logo-search{
+    width: 22%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 5px;
+}
+
+.fb-logo{
+
+    font-size: 40px;
+    color: blue;
+    background: #ffffff;
+    border-radius: 50%;
+}
+
+.search{
+    height: 40px;
+    width: 240px;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    padding: 10px;
+    background-color:#3A3B3C;
+    color: #E4E6EB;
+}
+
+.search::placeholder{
+    color: #B0B3B8;
+}
+
+.nav-tabs{
+    height: 100%;
+    width: 53%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.items{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+    list-style: none;
+    font-size: 30px;
+    min-width: max-content;
+}
+
+.items li{
+    width: 120px;
+    height: 100%;
+}
+
+
+.items li a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    font-size: 25px;
+    color: #d8d7d7;
+}
+
+.items li:hover{
+    background-color: #393a3b;
+    border-bottom: 4px solid #0866ff;
+    border-radius: 5px;
+}
+
+.items li a:hover{
+    color: #0866ff;
+}
+
+.nav-list{
+    width: 25%;
+    height: 100%;
+}
+
+
+
+.user{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    text-decoration: none;
+    list-style: none;
+}
+
+.user li{
+    width: 60px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #393a3b;
+    border-radius: 100%;
+}
+
+.user li:last-child{
+    background-color: #242526;
+}
+
+.user li a{
+    color: #ffffff;
+    font-size: 25px;
+}
+
+.user li:hover{
+    background-color: #4e4f50;
+}
+
+.main{
+    width: 100%;
+    min-height: 600px;
+    display: flex;
+    align-items: flex-start;
+    margin-top: 20px;
+}
+
+.main-left{
+   width: 22%;
+   min-height: 600px;
+   display: flex;
+   justify-content: flex-start;
+   position: sticky;
+   top: 76px;
+   align-self: flex-start;
+}
+
+.menu-left{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-left li{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+
+.menu-left li a{
+    text-decoration: none;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.menu-left li a i{
+    width: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+.menu-left li a p{
+    font-size: 15px;
+    color: whitesmoke;
+}
+
+.menu-left li:hover{
+    background-color: #4e4f50;
+    border-radius: 10px;
+}
+
+.main-mid{
+    width: 53%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    list-style: none;
+    font-size: 30px;
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+
+.box-think{
+    width: 71%;
+    height: 64px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    align-items: center;
+    background-color: #242526;
+    padding-left: 10px;
+    border-radius: 10px;
+}
+
+.box-think input {
+    width: 70%;
+    height: 40px;
+    padding: 10px;
+    border-radius: 50px;
+    outline: none;
+    border: none;
+    background-color: #3A3B3C;
+    color: #E4E6EB;
+}
+
+.box-think input::placeholder{
+    color: #B0B3B8;
+}
+
+.news{
+    width: 70%;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.news .img{
+    width: calc(100% / 6 - 5px);
+    height: 100%;
+    background-color: #0866ff;
+}
+
+.news .img img{
+    width: 100%;
+    height: 100%;
+}
+
+.feed {
+    width: 70%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.feed .post{
+    width: 100%;
+    height: 100%;
+}
+
+.feed .post img{
+    width: 100%;
+    height: auto;
+}
+
+.main-right{
+    width: 25%;
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    color: #B0B3B8;
+    gap: 10px;
+    position: sticky;
+    top: 76px;
+    align-self: flex-start;
+}
+
+.sponsorship{
+    width: 100%;
+    height: 150px;
+    background-color: #0866ff;
+}
+
+/* Thu gọn hai cột bên để giữ vùng bảng tin ở giữa. */
+@media (max-width: 1100px){
+    .main-left{
+        display: none;
+        overflow: hidden;
+    }
+
+    .main-mid{
+        width: 70%;
+        margin-inline: auto;
+    }
+
+    .main-right{
+        width: 30%;
+    }
+}
+
+@media (max-width: 800px){
+    .main-right{
+        display: none;
+        overflow: hidden;
+    }
+
+    .main-mid{
+        width: 100%;
+        padding-inline: 16px;
+    }
+
+    .box-think,
+    .news,
+    .feed{
+        width: min(100%, 600px);
+    }
+
+    .nav-tabs{
+        /* flex: 1 1 auto; */
+        width: auto;
+        overflow: hidden;
+    }
+
+    .items{
+        justify-content: flex-start;
+    }
+
+    .items li{
+        flex: 0 0 72px;
+    }
+
+    .logo-search{
+        width: auto;
+        flex: 0 1 30%;
+        min-width: 56px;
+    }
+
+    .search{
+        min-width: 0;
+        width: 100%;
+    }
+
+    .nav-list{
+        width: auto;
+        flex: 0 0 auto;
+    }
+
+    .user{
+        gap: 4px;
+    }
+
+    .user li{
+        width: 44px;
+        flex: 0 0 44px;
+    }
+}
+
+@media (max-width: 560px){
+    .nav-tabs{
+        display: none;
+    }
+
+    .search{
+        display: none;
+    }
+
+    .logo-search{
+        flex: 0 0 52px;
+    }
+
+    .items li{
+        flex-basis: 52px;
+    }
+
+    .user li{
+        width: 38px;
+        flex-basis: 38px;
+    }
+
+    .news{
+        height: 120px;
+        overflow: hidden;
+    }
+}
